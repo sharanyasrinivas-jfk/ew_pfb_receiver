@@ -139,4 +139,4 @@ channelized receiver's advantage:
 
 ## License
 
-Provided for academic / research use.
+MIT License - see [LICENSE](LICENSE).
