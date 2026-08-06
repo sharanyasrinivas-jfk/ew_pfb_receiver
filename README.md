@@ -1,4 +1,4 @@
-# Design and Performance Analysis of a Channelized Polyphase Filter Bank Based Electronic Warfare Receiver Under Barrage Jamming
+# Performance Analysis of a Noise Jamming Technique using Radar Receiver Model
 
 MATLAB implementation accompanying the design report of the same name
 (Sharanya S., 2026). This project implements and compares two Electronic
